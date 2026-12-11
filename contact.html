@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hilla Coffee | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Hilla Coffee</a>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About &amp; Menu</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <h1>Contact Hilla Coffee</h1>
+          <p class="lead-text">
+            Have a question about our specialty beans, daily menu, or group visits? Send us a message or visit our shop in Hillah.
+          </p>
+
+          <div class="info-box">
+            <h2>Shop Details</h2>
+            <p><strong>Address:</strong> 40th Street, Hillah, Babylon, Iraq</p>
+            <p><strong>Phone:</strong> 07801234567</p>
+            <p><strong>Email:</strong> info@hillacoffee.example</p>
+            <p><strong>Hours:</strong> Daily, 8:00 AM – 11:00 PM</p>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2>Send a Message</h2>
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+              <small class="error-message" id="nameError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="name@example.com" required>
+              <small class="error-message" id="emailError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="topic">Topic</label>
+              <select id="topic" name="topic" required>
+                <option value="">Select a topic</option>
+                <option value="menu">Menu &amp; Drinks</option>
+                <option value="beans">Specialty Beans</option>
+                <option value="feedback">Visit &amp; Feedback</option>
+              </select>
+              <small class="error-message" id="topicError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message here" required></textarea>
+              <small class="error-message" id="messageError"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Hilla Coffee. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About &amp; Menu</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

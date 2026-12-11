@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hilla Coffee | About &amp; Menu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Hilla Coffee</a>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About &amp; Menu</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1>About Hilla Coffee &amp; Our Mission</h1>
+        <p class="lead-text">
+          Founded in Hillah, Babylon, Hilla Coffee is a calm specialty coffee shop focused on carefully selected beans, daily roasting, and balanced drinks served in a welcoming environment.
+        </p>
+
+        <figure class="about-media">
+          <img src="images/about.jpg" alt="Freshly prepared specialty coffee served at Hilla Coffee">
+          <figcaption>Daily espresso and pour-over preparation at Hilla Coffee</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Coffee &amp; Bakery Menu</h2>
+
+        <div class="filter-controls" role="group" aria-label="Filter menu by category">
+          <button type="button" class="filter-btn active" data-category="all">All</button>
+          <button type="button" class="filter-btn" data-category="espresso">Espresso</button>
+          <button type="button" class="filter-btn" data-category="brew">Pour-Over</button>
+          <button type="button" class="filter-btn" data-category="cold-bakery">Cold &amp; Bakery</button>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="menu-table">
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Category</th>
+                <th>Description</th>
+                <th>Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-category="espresso">
+                <td>Double Espresso</td>
+                <td>Espresso</td>
+                <td>Rich concentrated extraction with smooth balance</td>
+                <td>3,500 IQD</td>
+              </tr>
+              <tr data-category="espresso">
+                <td>Flat White</td>
+                <td>Espresso</td>
+                <td>Double espresso with velvety steamed milk</td>
+                <td>4,500 IQD</td>
+              </tr>
+              <tr data-category="brew">
+                <td>V60 Ethiopian</td>
+                <td>Pour-Over</td>
+                <td>Hand-poured brew highlighting floral and fruity notes</td>
+                <td>5,500 IQD</td>
+              </tr>
+              <tr data-category="brew">
+                <td>V60 Colombian</td>
+                <td>Pour-Over</td>
+                <td>Balanced hand brew with caramel and nutty tones</td>
+                <td>5,500 IQD</td>
+              </tr>
+              <tr data-category="cold-bakery">
+                <td>Iced Spanish Latte</td>
+                <td>Cold &amp; Bakery</td>
+                <td>Chilled milk coffee prepared with sweet condensed milk</td>
+                <td>5,000 IQD</td>
+              </tr>
+              <tr data-category="cold-bakery">
+                <td>Butter Croissant</td>
+                <td>Cold &amp; Bakery</td>
+                <td>Freshly baked flaky pastry with a soft interior</td>
+                <td>3,000 IQD</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Hilla Coffee. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About &amp; Menu</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
